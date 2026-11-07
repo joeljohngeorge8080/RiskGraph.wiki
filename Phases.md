@@ -1,0 +1,25 @@
+# Phases
+
+One chapter per phase, in the A-S template. Mirrors `docs/phases/`.
+
+- [PHASE 0 — Project Definition & Threat Model](Phase-00)
+- [PHASE 1 — Repository & Development Environment](Phase-01)
+- [PHASE 3: Scanner orchestration engine (hardened DockerRunner)](Phase-03)
+- [PHASE 4: Scanner adapters (five hardened images)](Phase-04)
+- [PHASE 5: Normalization, correlation and SBOM](Phase-05)
+- [PHASE 7: Context enrichment (NVD, EPSS, KEV, manifest, Kubernetes and Compose)](Phase-07)
+- [PHASE 8: Reachability (L0–L3)](Phase-08)
+- [PHASE 9: Security graph (invariants, neighbourhood queries, loader)](Phase-09)
+- [PHASE 10: Attack-path engine (scenario E, performance budget)](Phase-10)
+- [PHASE 11: Contextual risk engine (scenarios, properties, GET /risks)](Phase-11)
+- [PHASE 12: AI explanation (evidence-grounded, validated, cached)](Phase-12)
+- [PHASE MVP — Scan, normalize, merge, prioritize (vertical slice)](Phase-MVP)
+- [PHASE MVP level 2: context-aware scoring](Phase-MVP2)
+- [PHASE MVP level 2, extended: reachability, attack paths, triage and history](Phase-MVP2-EXT)
+- [PHASE X0: baseline dataset and metrics (expansion plan)](Phase-X0)
+- [PHASE X1: evidence and assurance contracts (expansion plan)](Phase-X1)
+- [PHASE X2: runtime and image intelligence (expansion plan)](Phase-X2)
+- [PHASE X3: the assured graph (expansion plan)](Phase-X3)
+- [PHASE X4: deep code analysis (expansion plan)](Phase-X4)
+- [PHASE X5: business logic and authorization (expansion plan)](Phase-X5)
+- [PHASE X6: risk v2 (expansion plan)](Phase-X6)
